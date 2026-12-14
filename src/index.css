@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Oswald:wght@500;600&family=Young+Serif&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #18231f;
+  background: #f1eddf;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --sand: #f1eddf;
+  --cream: #faf8ef;
+  --forest: #173a32;
+  --ink: #1b201e;
+  --orange: #c85d35;
+  --line: #c9c3b1;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--sand); }
+button, input, select { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
